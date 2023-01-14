@@ -1,7 +1,3 @@
-# Linux install instructions for SlimeVR Wrangler
-
-***
-
 ## Ubuntu install instructions:
 * You probably need to be in the "input" group, check by opening a terminal and typing: `groups`, the contents should contain "input". If it doesn't, add  yourself to that group and restart: `sudo usermod -a -G input $USER`
 * Most of the required things are already installed in ubuntu, but there's some things that you should verify:
